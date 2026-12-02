@@ -1,3 +1,5 @@
+<img src="docs/ae-marker-renderer-icon.png" alt="Marker Region Render icon" width="96" height="96">
+
 # Marker Region Render
 
 **One composition. A whole batch of exports.**
